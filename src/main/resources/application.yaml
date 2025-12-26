@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: springsecurity
+
+  redis:
+    host: localhost
+    port: 6379
+
+  data:
+    mongodb:
+      uri: mongodb+srv://vedant444:root@cluster0.3m7lfwx.mongodb.net/springsecurity?retryWrites=true&w=majority
+
+server:
+  port: 8080
